@@ -2,7 +2,6 @@
   "name": "실마리 Silmari",
   "short_name": "실마리",
   "description": "Korean words, in Hangul, learned through the syllables they share.",
-  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
